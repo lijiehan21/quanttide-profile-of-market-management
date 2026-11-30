@@ -12,6 +12,8 @@
 
 ### 新增
 
+- 新增 `quanttide-tech/qtclass/mechanism.md`：产品机制设计专篇（游戏规则、实践课、收作业、直接反馈四条的完整讨论），index 产品机制节收敛为摘要+指针
+- 新增 `quanttide-tech/qtclass/quotes.md`：金句集（边玩边学、不体验真的学不明白等，分机制与营销两组）
 - `quanttide-tech/qtclass/index.md` 重写：立「产品机制」四条（游戏规则、实践课、收作业、直接反馈）为正文第一节，信不信/买不买/渠道改为机制的认知侧投影；channel 选人带动改标为游戏规则的投影
 - `quanttide-tech/qtclass/` 三篇补 11-30 AI编程群讨论：channel 补没反馈就主动推、选人带动；content 补活案例（游戏上线与返工痕迹）；index 补上头体验的具体说法
 - `quanttide-tech/qtclass/index.md` 按「信不信 / 买不买」两步重写为总纲：真的能学会（案例、收作业、实践课）→ 买与不买有很大区别（演示预览）→ 导流渠道；补案例带失败痕迹、卡点即付费点、为什么是现在

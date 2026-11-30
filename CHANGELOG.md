@@ -12,7 +12,8 @@
 
 ### 新增
 
-- `quanttide-tech/qtclass/index.md` 按「信不信 / 买不买」两步重写为总纲：真的能学会（案例、收作业、实践课）→ 买与不买有很大区别（演示预览）→ 导流渠道
+- `quanttide-tech/qtclass/index.md` 按「信不信 / 买不买」两步重写为总纲：真的能学会（案例、收作业、实践课）→ 买与不买有很大区别（演示预览）→ 导流渠道；补案例带失败痕迹、卡点即付费点、为什么是现在
+- `quanttide-tech/qtclass/channel.md` 补拉新用券计价（接入 qtclass 价目表）、评论区收口（固定话术接上演示）
 - 新增 `quanttide-tech/qtclass/channel.md`：投放渠道（短视频平台投放、参与过课程人员拉新）
 - 新增 `quanttide-tech/qtclass/persona.md`：营销画像（浅用 AI 未编程者，门槛是纸糊的）
 - 新增 `quanttide-tech/qtclass/content.md`：用户案例内容计划（官方参考答案 + N 个学生案例，数量质量双控）

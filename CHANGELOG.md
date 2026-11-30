@@ -12,6 +12,10 @@
 
 ### 新增
 
+- 新增 `quanttide-tech/qtclass/channel.md`：投放渠道（短视频平台投放、参与过课程人员拉新）
+- 新增 `quanttide-tech/qtclass/persona.md`：营销画像（浅用 AI 未编程者，门槛是纸糊的）
+- 新增 `quanttide-tech/qtclass/content.md`：用户案例内容计划（官方参考答案 + N 个学生案例，数量质量双控）
+- 新增 `quanttide-tech/qtclass/index.md`：AI 编程班营销档案（用户案例堆成果、收作业进班级机制、短视频吊胃口、实践课不怕放出内容），自课堂营销讨论提炼
 - 新增 `quanttide-academy/index.md`：实训基地教学实习模式的营销档案（摆事实的内容、筛选即营销、规则让步差异点），自 09-05 与 11-03 日志提炼
 - `quanttide-tech/index.md` 补 2026-11-03 日志增量：营销三部分定义与第二大脑优先级（营销高于商务、商务管定价）、「不做什么比做什么更重要」、渠道选型（小红书不适合，AI 社区与 GitHub 更适合）；日志正本计数 5 → 6 篇
 - 新增 `quanttide-tech/index.md`：量潮科技营销档案（内容、活动、渠道），自 5 篇营销日志提炼

@@ -12,6 +12,7 @@
 
 ### 新增
 
+- `quanttide-tech/qtclass/` 三篇补 11-30 AI编程群讨论：channel 补没反馈就主动推、选人带动；content 补活案例（游戏上线与返工痕迹）；index 补上头体验的具体说法
 - `quanttide-tech/qtclass/index.md` 按「信不信 / 买不买」两步重写为总纲：真的能学会（案例、收作业、实践课）→ 买与不买有很大区别（演示预览）→ 导流渠道；补案例带失败痕迹、卡点即付费点、为什么是现在
 - `quanttide-tech/qtclass/channel.md` 补拉新用券计价（接入 qtclass 价目表）、评论区收口（固定话术接上演示）
 - 新增 `quanttide-tech/qtclass/channel.md`：投放渠道（短视频平台投放、参与过课程人员拉新）

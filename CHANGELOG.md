@@ -12,6 +12,7 @@
 
 ### 新增
 
+- `quanttide-tech/qtclass/` 以「作品是活的循环」为纲重写：mechanism 重写为对上课的理解 + 作品循环 + 学习路径，四条机制降为循环上的位置；index 总纲改挂循环；content/persona/channel 各补一行活作品视角；quotes 补四条本质句
 - `quanttide-tech/qtclass/` 补 11-30 晚群讨论卖点：content 补互评试玩链与「黄金矿工」好评原话；index 补「AI 短板=我们的难度」；mechanism 掌控力补多 AI 工作流；quotes 补三条；quotes 增「状态」组存班级观察
 - 新增 `quanttide-tech/qtclass/mechanism.md`：产品机制设计专篇（对上课的理解 + 由它设计的学习路径六步），index 产品机制节收敛为摘要+指针
 - 新增 `quanttide-tech/qtclass/quotes.md`：金句集（边玩边学、不体验真的学不明白等，分机制与营销两组）

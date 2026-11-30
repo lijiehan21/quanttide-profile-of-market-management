@@ -12,6 +12,7 @@
 
 ### 新增
 
+- `quanttide-tech/qtclass/` 补 11-30 深夜群讨论：content 补「料有两种：成品与过程（学生自发贴学习记录）」；mechanism 氛围自持补互荐工具实锤；persona 补画像被现场验证（价格敏感、自己摸路）
 - `quanttide-tech/qtclass/` 补「氛围自持」：mechanism 循环节记「设计者什么也没做，氛围自己起来」为机制成立的最强证据；quotes 状态组存原话
 - `quanttide-tech/qtclass/` 以「堆数量即策略」改写：content 重写（数量即可信度、零成本放量、每个作品一个入口、质量是底线非精修）；index 内容节同步；channel 补不求爆款求铺开；mechanism 循环补营销只负责录下来发出去；quotes 存原话
 - `quanttide-tech/qtclass/` 以「作品是活的循环」为纲重写：mechanism 重写为对上课的理解 + 作品循环 + 学习路径，四条机制降为循环上的位置；index 总纲改挂循环；content/persona/channel 各补一行活作品视角；quotes 补四条本质句

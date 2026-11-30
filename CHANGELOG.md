@@ -12,6 +12,7 @@
 
 ### 新增
 
+- `quanttide-tech/qtclass/` 补 11-30 晚群讨论卖点：content 补互评试玩链与「黄金矿工」好评原话；index 补「AI 短板=我们的难度」；mechanism 掌控力补多 AI 工作流；quotes 补三条
 - 新增 `quanttide-tech/qtclass/mechanism.md`：产品机制设计专篇（对上课的理解 + 由它设计的学习路径六步），index 产品机制节收敛为摘要+指针
 - 新增 `quanttide-tech/qtclass/quotes.md`：金句集（边玩边学、不体验真的学不明白等，分机制与营销两组）
 - `quanttide-tech/qtclass/index.md` 重写：立「产品机制」四条（游戏规则、实践课、收作业、直接反馈）为正文第一节，信不信/买不买/渠道改为机制的认知侧投影；channel 选人带动改标为游戏规则的投影

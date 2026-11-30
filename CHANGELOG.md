@@ -12,6 +12,7 @@
 
 ### 新增
 
+- `quanttide-tech/qtclass/quotes.md` 定位改为营销金句及证据：删状态组（原话移入 mechanism 氛围段），每条补出处/证据；mechanism 补效率实测（单次 1~1.5 小时、反馈快于设计者预期）；index 买不买补短课时回答时间顾虑
 - `quanttide-tech/qtclass/` 补 11-30 深夜群讨论：content 补「料有两种：成品与过程（学生自发贴学习记录）」；mechanism 氛围自持补互荐工具实锤；persona 补画像被现场验证（价格敏感、自己摸路）
 - `quanttide-tech/qtclass/` 补「氛围自持」：mechanism 循环节记「设计者什么也没做，氛围自己起来」为机制成立的最强证据；quotes 状态组存原话
 - `quanttide-tech/qtclass/` 以「堆数量即策略」改写：content 重写（数量即可信度、零成本放量、每个作品一个入口、质量是底线非精修）；index 内容节同步；channel 补不求爆款求铺开；mechanism 循环补营销只负责录下来发出去；quotes 存原话
